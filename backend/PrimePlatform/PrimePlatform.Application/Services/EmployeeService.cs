@@ -1,5 +1,5 @@
 ﻿using Mapster;
-using PrimePlatform.Application.DTOs;
+using PrimePlatform.Application.DTOs.Employee;
 using PrimePlatform.Application.Interfaces;
 using PrimePlatform.Application.Interfaces.Repositories;
 using PrimePlatform.Domain.Entities;
@@ -13,23 +13,23 @@ namespace PrimePlatform.Application.Services
 {
     public class EmployeeService : IEmployeeService
     {
-        private readonly IEmployeeRepository _employeeRepository;
+        private readonly IEmployeeRepository employeeRepository;
 
         public EmployeeService(IEmployeeRepository employeeRepository)
         {
-            _employeeRepository = employeeRepository;
+            this.employeeRepository = employeeRepository;
         }
 
         public async Task<List<EmployeeDto>> GetAllAsync()
         {
-            var employees = await _employeeRepository.GetAllAsync();
+            var employees = await employeeRepository.GetAllAsync();
 
             return employees.Adapt<List<EmployeeDto>>();
         }
 
         public async Task<EmployeeDto?> GetByIdAsync(Guid id)
         {
-            var employee = await _employeeRepository.GetByIdAsync(id);
+            var employee = await employeeRepository.GetByIdAsync(id);
 
             return employee?.Adapt<EmployeeDto>();
         }
@@ -38,7 +38,7 @@ namespace PrimePlatform.Application.Services
         {
             var employee = dto.Adapt<Employee>();
 
-            var createdEmployee = await _employeeRepository.CreateAsync(employee);
+            var createdEmployee = await employeeRepository.CreateAsync(employee);
 
             return createdEmployee.Adapt<EmployeeDto>();
         }
@@ -49,7 +49,7 @@ namespace PrimePlatform.Application.Services
 
             employee.Id = id;
 
-            var updatedEmployee = await _employeeRepository.UpdateAsync(employee);
+            var updatedEmployee = await employeeRepository.UpdateAsync(employee);
 
             return updatedEmployee?.Adapt<EmployeeDto>();
 
@@ -57,7 +57,7 @@ namespace PrimePlatform.Application.Services
 
         public async Task<bool> DeleteAsync(Guid id)
         {
-            return await _employeeRepository.DeleteAsync(id);
+            return await employeeRepository.DeleteAsync(id);
         }
 
         

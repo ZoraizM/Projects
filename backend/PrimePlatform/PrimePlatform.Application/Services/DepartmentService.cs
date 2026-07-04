@@ -1,5 +1,5 @@
 ﻿using Mapster;
-using PrimePlatform.Application.DTOs;
+using PrimePlatform.Application.DTOs.Department;
 using PrimePlatform.Application.Interfaces;
 using PrimePlatform.Application.Interfaces.Repositories;
 using PrimePlatform.Domain.Entities;
@@ -13,23 +13,23 @@ namespace PrimePlatform.Application.Services
 {
     public class DepartmentService : IDepartmentService
     {
-        private readonly IDepartmentRepository _departmentRepository;
+        private readonly IDepartmentRepository departmentRepository;
 
         public DepartmentService(IDepartmentRepository departmentRepository)
         {
-            _departmentRepository = departmentRepository;
+            this.departmentRepository = departmentRepository;
         }
 
         public async Task<List<DepartmentDto>> GetAllAsync()
         {
-            var departments = await _departmentRepository.GetAllAsync();
+            var departments = await departmentRepository.GetAllAsync();
 
             return departments.Adapt<List<DepartmentDto>>();
         }
 
         public async Task<DepartmentDto?> GetByIdAsync(Guid id)
         {
-            var department = await _departmentRepository.GetByIdAsync(id);
+            var department = await departmentRepository.GetByIdAsync(id);
 
             if (department == null)
                 return null;
@@ -42,7 +42,7 @@ namespace PrimePlatform.Application.Services
             var department = dto.Adapt<Department>();
 
             var createdDepartment =
-                await _departmentRepository.CreateAsync(department);
+                await departmentRepository.CreateAsync(department);
 
             return createdDepartment.Adapt<DepartmentDto>();
         }
@@ -54,14 +54,14 @@ namespace PrimePlatform.Application.Services
             department.Id = id;
 
             var updatedDepartment =
-                await _departmentRepository.UpdateAsync(department);
+                await departmentRepository.UpdateAsync(department);
 
             return updatedDepartment?.Adapt<DepartmentDto>();
         }
 
         public async Task<bool> DeleteAsync(Guid id)
         {
-            return await _departmentRepository.DeleteAsync(id);
+            return await departmentRepository.DeleteAsync(id);
         }
     }
 }

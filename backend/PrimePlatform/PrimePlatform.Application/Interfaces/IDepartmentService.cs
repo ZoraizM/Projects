@@ -1,4 +1,4 @@
-﻿using PrimePlatform.Application.DTOs;
+﻿using PrimePlatform.Application.DTOs.Department;
 using PrimePlatform.Domain.Entities;
 using System;
 using System.Collections.Generic;

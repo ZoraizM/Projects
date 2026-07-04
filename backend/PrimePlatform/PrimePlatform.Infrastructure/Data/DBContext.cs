@@ -3,9 +3,9 @@ using PrimePlatform.Domain.Entities;
 
 namespace PrimePlatform.Infrastructure.Data
 {
-    public class DBContext : DbContext
+    public class PrimeContext : DbContext
     {
-        public DBContext(DbContextOptions<DBContext> options) : base(options) {}
+        public PrimeContext(DbContextOptions<PrimeContext> options) : base(options) {}
 
         public DbSet<Employee> Employees { get; set; } = null!;
 
@@ -14,5 +14,11 @@ namespace PrimePlatform.Infrastructure.Data
         public DbSet<EmployeeTimeLog> EmployeeTimeLogs { get; set; } = null!;
 
         public DbSet<LeaveRequest> LeaveRequests { get; set; } = null!;
+
+        public DbSet<Designation> Designations { get; set; } = null!;
+
+        public DbSet<Attendance> Attendances { get; set; } = null!;
+
+        public DbSet<Payroll> Payrolls { get; set; } = null!;
     }
 }

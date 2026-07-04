@@ -12,38 +12,38 @@ namespace PrimePlatform.Infrastructure.Repositories
 {
     public class DepartmentRepository : IDepartmentRepository
     {
-        private readonly DBContext _context;
+        private readonly PrimeContext context;
 
-        public DepartmentRepository(DBContext context)
+        public DepartmentRepository(PrimeContext context)
         {
-            _context = context;
+            this.context = context;
         }
 
         public async Task<List<Department>> GetAllAsync()
         {
-            return await _context.Departments
-                .Include(d => d.Employees)
+            return await context.Departments
+                .AsNoTracking()
                 .ToListAsync();
         }
 
         public async Task<Department?> GetByIdAsync(Guid id)
         {
-            return await _context.Departments
-                .Include(d => d.Employees)
+            return await context.Departments
+                .AsNoTracking()
                 .FirstOrDefaultAsync(d => d.Id == id);
         }
 
         public async Task<Department> CreateAsync(Department department)
         {
-            _context.Departments.Add(department);
-            await _context.SaveChangesAsync();
+            context.Departments.Add(department);
+            await context.SaveChangesAsync();
 
             return department;
         }
 
         public async Task<Department?> UpdateAsync(Department department)
         {
-            var existingDepartment = await _context.Departments.FindAsync(department.Id);
+            var existingDepartment = await context.Departments.FindAsync(department.Id);
 
             if (existingDepartment == null)
                 return null;
@@ -51,20 +51,20 @@ namespace PrimePlatform.Infrastructure.Repositories
             existingDepartment.Name = department.Name;
             existingDepartment.UpdatedOn = DateTime.UtcNow;
 
-            await _context.SaveChangesAsync();
+            await context.SaveChangesAsync();
 
             return existingDepartment;
         }
 
         public async Task<bool> DeleteAsync(Guid id)
         {
-            var department = await _context.Departments.FindAsync(id);
+            var department = await context.Departments.FindAsync(id);
 
             if (department == null)
                 return false;
 
-            _context.Departments.Remove(department);
-            await _context.SaveChangesAsync();
+            context.Departments.Remove(department);
+            await context.SaveChangesAsync();
 
             return true;
         }

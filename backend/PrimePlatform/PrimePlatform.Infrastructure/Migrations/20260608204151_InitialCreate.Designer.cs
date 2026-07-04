@@ -11,7 +11,7 @@ using PrimePlatform.Infrastructure.Data;
 
 namespace PrimePlatform.Infrastructure.Migrations
 {
-    [DbContext(typeof(DBContext))]
+    [DbContext(typeof(PrimeContext))]
     [Migration("20260608204151_InitialCreate")]
     partial class InitialCreate
     {

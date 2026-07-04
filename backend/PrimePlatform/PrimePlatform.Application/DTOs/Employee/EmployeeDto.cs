@@ -22,7 +22,7 @@ namespace PrimePlatform.Application.DTOs.Employee
 
         public DateTime JoiningDate { get; set; }
 
-        public decimal MonthlySalary { get; set; }
+        public decimal Salary { get; set; }
 
         public Guid DepartmentId { get; set; }
 

@@ -16,7 +16,7 @@ namespace PrimePlatform.Application.DTOs.Employee
 
         public string PhoneNumber { get; set; } = string.Empty;
 
-        public decimal MonthlySalary { get; set; }
+        public decimal Salary { get; set; }
 
         public Guid DepartmentId { get; set; }
     }

@@ -1,0 +1,14 @@
+﻿using PrimePlatform.Domain.Common;
+
+namespace PrimePlatform.Domain.Entities;
+
+public class Designation : BaseEntity
+{
+    public string Title { get; set; } = string.Empty;
+
+    public string Code { get; set; } = string.Empty;
+
+    public string Description { get; set; } = string.Empty;
+
+    public ICollection<Employee> Employees { get; set; } = new List<Employee>();
+}

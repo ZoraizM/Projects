@@ -10,69 +10,69 @@ using System.Threading.Tasks;
 
 namespace PrimePlatform.Infrastructure.Repositories
 {
-        public class EmployeeRepository : IEmployeeRepository
+    public class EmployeeRepository : IEmployeeRepository
+    {
+        private readonly PrimeContext context;
+
+        public EmployeeRepository(PrimeContext context)
         {
-            private readonly DBContext _context;
-
-            public EmployeeRepository(DBContext context)
-            {
-                _context = context;
-            }
-
-            public async Task<List<Employee>> GetAllAsync()
-            {
-                return await _context.Employees
-                    .Include(e => e.Department)
-                    .ToListAsync();
-            }
-
-            public async Task<Employee?> GetByIdAsync(Guid id)
-            {
-                return await _context.Employees
-                    .Include(e => e.Department)
-                    .FirstOrDefaultAsync(e => e.Id == id);
-            }
-
-            public async Task<Employee> CreateAsync(Employee employee)
-            {
-                _context.Employees.Add(employee);
-                await _context.SaveChangesAsync();
-                return employee;
-            }
-
-            public async Task<Employee?> UpdateAsync(Employee employee)
-            {
-                var existingEmployee = await _context.Employees.FindAsync(employee.Id);
-
-                if (existingEmployee == null)
-                    return null;
-
-                existingEmployee.EmployeeCode = employee.EmployeeCode;
-                existingEmployee.FirstName = employee.FirstName;
-                existingEmployee.LastName = employee.LastName;
-                existingEmployee.Email = employee.Email;
-                existingEmployee.MonthlySalary = employee.MonthlySalary;
-                existingEmployee.DepartmentId = employee.DepartmentId;
-                existingEmployee.UpdatedOn = DateTime.UtcNow;
-
-                await _context.SaveChangesAsync();
-
-                return existingEmployee;
-            }
-
-            public async Task<bool> DeleteAsync(Guid id)
-            {
-                var employee = await _context.Employees.FindAsync(id);
-
-                if (employee == null)
-                    return false;
-
-                _context.Employees.Remove(employee);
-                await _context.SaveChangesAsync();
-
-                return true;
-            }
+            this.context = context;
         }
 
+        public async Task<List<Employee>> GetAllAsync()
+        {
+            return await context.Employees
+                .AsNoTracking()
+                .ToListAsync();
+        }
+
+        public async Task<Employee?> GetByIdAsync(Guid id)
+        {
+            return await context.Employees
+                .AsNoTracking()
+                .FirstOrDefaultAsync(e => e.Id == id);
+        }
+
+        public async Task<Employee> CreateAsync(Employee employee)
+        {
+            context.Employees.Add(employee);
+            await context.SaveChangesAsync();
+            return employee;
+        }
+
+        public async Task<Employee?> UpdateAsync(Employee employee)
+        {
+            var existingEmployee = await context.Employees.FindAsync(employee.Id);
+
+            if (existingEmployee == null)
+                return null;
+
+            existingEmployee.EmployeeCode = employee.EmployeeCode;
+            existingEmployee.FirstName = employee.FirstName;
+            existingEmployee.LastName = employee.LastName;
+            existingEmployee.Email = employee.Email;
+            existingEmployee.Salary = employee.Salary;
+            existingEmployee.DepartmentId = employee.DepartmentId;
+            existingEmployee.UpdatedOn = DateTime.UtcNow;
+
+            await context.SaveChangesAsync();
+
+            return existingEmployee;
+        }
+
+        public async Task<bool> DeleteAsync(Guid id)
+        {
+            var employee = await context.Employees.FindAsync(id);
+
+            if (employee == null)
+                return false;
+
+            context.Employees.Remove(employee);
+            await context.SaveChangesAsync();
+
+            return true;
+        }
     }
+
+}
 

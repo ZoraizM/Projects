@@ -17,10 +17,18 @@ namespace PrimePlatform.Domain.Entities
 
         public DateTime JoiningDate { get; set; }
 
-        public decimal MonthlySalary { get; set; }
+        public decimal Salary { get; set; }
 
         public Guid DepartmentId { get; set; }
 
+        public Guid DesignationId { get; set; }
+
         public Department Department { get; set; } = null!;
+
+        public Designation Designation { get; set; } = null!;
+
+        public ICollection<Attendance> Attendances { get; set; } = [];
+
+        public ICollection<Payroll> PayrollRecords { get; set; } = [];
     }
 }
