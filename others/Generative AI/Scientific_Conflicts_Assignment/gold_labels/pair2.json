@@ -1,0 +1,21 @@
+{
+  "pair_id": "mazari-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://doi.org/10.1145/3038912.3052569"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2005.09683"
+  },
+  "conflicting_claim": "Neural collaborative filtering gives better recommendation results than traditional matrix factorization.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 4.2 and Figure 4, PDF pp. 6–7: NeuMF performed better than the compared baselines on MovieLens and Pinterest using HR@10 and NDCG@10.",
+  "evidence_b": "Sections 3.1–3.3 and Figure 2, PDF pp. 4–6: the authors used the same dataset splits and evaluation protocol. A well-tuned dot-product matrix factorization model performed best on almost all tested settings.",
+  "explanation": "He et al. reported better recommendation results with their neural models. Rendle et al. revisited the experiments and found that a simple matrix factorization model could perform better when its settings were properly tuned. The difference is mainly about the baseline and tuning, not whether neural networks are useful in general."
+}

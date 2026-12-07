@@ -1,0 +1,10 @@
+Pair 1: Does power posing affect hormones and risk-taking?
+Proposed conflict type: Replication failure
+
+Paper A: Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance
+PDF: https://www2.psych.purdue.edu/~gfrancis/Classes/PSY392/CarneyEtAl2010.pdf
+
+Paper B: Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women
+PDF: https://www.zne.uzh.ch/dam/jcr%3Ae5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%2520Science-2015-Ranehill-0956797614553946.pdf
+
+Disagreement: Carney et al. report hormonal changes and increased risk tolerance, while Ranehill et al. fail to reproduce these effects in a larger sample.

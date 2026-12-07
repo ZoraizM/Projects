@@ -1,0 +1,7 @@
+Read the texts from Paper A and Paper B. Find the main scientific disagreement between them.
+
+Return only a JSON object with these fields:
+- conflicting_claim: the specific claim on which the papers disagree.
+- conflict_type: one of the allowed categories below.
+- explanation: explain the disagreement in two to four sentences.
+Use only the supplied texts. Do not invent evidence.

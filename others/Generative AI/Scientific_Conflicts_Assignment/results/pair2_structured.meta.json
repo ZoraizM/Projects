@@ -1,0 +1,10 @@
+{
+  "pair_id": "mazari-pair2",
+  "strategy": "structured",
+  "model_requested": "gemini-3.1-flash-lite",
+  "model_returned": "gemini-3.1-flash-lite",
+  "temperature": 0,
+  "timestamp_utc": "2026-12-06T18:53:37.721007+00:00",
+  "input_sha256": "6a99c3c89a07652d92291394ee5f107178a35084ea202f03a3d966b13ae694de",
+  "prompt_sha256": "14824149a664ad5efdbe1955bb86d2d299ad4b5e44a251790d83a57afdeac3d2"
+}

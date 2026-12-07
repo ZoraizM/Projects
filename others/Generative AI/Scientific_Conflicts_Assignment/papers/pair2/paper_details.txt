@@ -1,0 +1,10 @@
+Pair 2: Does neural collaborative filtering outperform traditional matrix factorization?
+Proposed conflict type: Methodological disagreement
+
+Paper A: Neural Collaborative Filtering
+PDF: https://arxiv.org/pdf/1708.05031
+
+Paper B: Neural Collaborative Filtering vs. Matrix Factorization Revisited
+PDF: https://arxiv.org/pdf/2005.09683
+
+Disagreement: He et al. report improved recommendation performance with neural collaborative filtering, while Rendle et al. find that a properly tuned dot-product model outperforms the proposed learned similarities.

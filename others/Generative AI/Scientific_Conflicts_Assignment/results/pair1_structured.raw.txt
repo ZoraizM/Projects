@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether power posing causes changes in hormonal levels (testosterone and cortisol) and behavioral risk tolerance.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A claims that high-power poses cause significant elevations in testosterone, decreases in cortisol, and increased risk tolerance. Paper B, a larger conceptual replication study, failed to find any significant effects of power posing on hormonal levels or behavioral risk-taking tasks. While both papers agree that power posing influences self-reported feelings of power, they directly contradict each other regarding the physiological and behavioral consequences of these poses."
+}

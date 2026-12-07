@@ -1,0 +1,21 @@
+{
+  "pair_id": "mazari-pair1",
+  "domain": "psychology",
+  "paper_a": {
+    "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+    "authors": "Dana R. Carney, Amy J. C. Cuddy, Andy J. Yap",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.1177/0956797610383437"
+  },
+  "paper_b": {
+    "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+    "authors": "Eva Ranehill, Anna Dreber, Magnus Johannesson, Susanne Leiberg, Sunhae Sul, Roberto A. Weber",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1177/0956797614553946"
+  },
+  "conflicting_claim": "High-power poses increase testosterone and willingness to take risks, and lower cortisol compared with low-power poses.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Results, printed p. 1366 and Figures 3–4 on p. 1367: the study of 42 participants found higher testosterone, lower cortisol and more risk-taking after high-power poses. 86.36% of the high-power group took the gamble, compared with 60% of the low-power group.",
+  "evidence_b": "Results, PDF p. 2 and Figure 1 on p. 3: the study of 200 participants found no significant effect on risk-taking (p = .215), testosterone (p = .162) or cortisol (p = .272). Participants still reported feeling more powerful.",
+  "explanation": "Carney et al. found that power poses affected hormones and risk-taking. Ranehill et al. repeated the study with more participants and an experimenter who did not know the assigned condition, but did not find significant effects on these outcomes. Both studies found an increase in feelings of power. The replication used a slightly different procedure, so the results do not prove that the effect is always zero."
+}

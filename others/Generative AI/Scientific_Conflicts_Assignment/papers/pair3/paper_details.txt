@@ -1,0 +1,10 @@
+Pair 3: Can attention weights explain neural NLP predictions?
+Proposed conflict type: Definition / scope mismatch
+
+Paper A: Attention is not Explanation
+PDF: https://aclanthology.org/N19-1357.pdf
+
+Paper B: Attention is not not Explanation
+PDF: https://aclanthology.org/D19-1002.pdf
+
+Disagreement: Jain and Wallace find standard attention weights generally unreliable as explanations, while Wiegreffe and Pinter challenge that conclusion and argue that attention can be informative under appropriate definitions and evaluation tests.

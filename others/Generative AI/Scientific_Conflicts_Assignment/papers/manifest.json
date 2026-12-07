@@ -1,0 +1,41 @@
+[
+  {
+    "pair_id": "mazari-pair1",
+    "papers": [
+      {
+        "file": "papers/pair1/Carney_et_al_2010.pdf",
+        "pdf_url": "https://www2.psych.purdue.edu/~gfrancis/Classes/PSY392/CarneyEtAl2010.pdf"
+      },
+      {
+        "file": "papers/pair1/Ranehill_et_al_2015.pdf",
+        "pdf_url": "https://www.zne.uzh.ch/dam/jcr%3Ae5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%2520Science-2015-Ranehill-0956797614553946.pdf"
+      }
+    ]
+  },
+  {
+    "pair_id": "mazari-pair2",
+    "papers": [
+      {
+        "file": "papers/pair2/He_et_al_2017.pdf",
+        "pdf_url": "https://arxiv.org/pdf/1708.05031"
+      },
+      {
+        "file": "papers/pair2/Rendle_et_al_2020.pdf",
+        "pdf_url": "https://arxiv.org/pdf/2005.09683"
+      }
+    ]
+  },
+  {
+    "pair_id": "mazari-pair3",
+    "papers": [
+      {
+        "file": "papers/pair3/Jain_Wallace_2019.pdf",
+        "pdf_url": "https://aclanthology.org/N19-1357.pdf"
+      },
+      {
+        "file": "papers/pair3/Wiegreffe_Pinter_2019.pdf",
+        "pdf_url": "https://aclanthology.org/D19-1002.pdf"
+      }
+    ]
+  }
+]

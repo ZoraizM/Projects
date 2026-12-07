@@ -1,0 +1,21 @@
+{
+  "pair_id": "mazari-pair3",
+  "domain": "natural language processing",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://aclanthology.org/N19-1357/"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://aclanthology.org/D19-1002/"
+  },
+  "conflicting_claim": "Attention weights can give meaningful explanations of predictions in neural NLP models.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 1, Figure 1 (printed p. 3543) and Section 6: attention weights often had weak agreement with other measures of feature importance. Different attention weights could also give almost the same prediction.",
+  "evidence_b": "Sections 2.1, 3.4, 4 and 5, printed pp. 13–19: the authors question whether an explanation must be unique and propose other tests. The trained attention weights were more useful than adversarial weights in their diagnostic model.",
+  "explanation": "Jain and Wallace argue that standard attention weights should not automatically be used to explain predictions. Wiegreffe and Pinter agree that attention can be misused, but argue that its usefulness depends on how explanation is defined and tested. The second paper does not claim that attention is always a reliable explanation."
+}

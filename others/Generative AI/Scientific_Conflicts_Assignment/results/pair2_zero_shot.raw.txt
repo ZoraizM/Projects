@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The effectiveness of using a multi-layer perceptron (MLP) versus a dot product for modeling user-item interactions in collaborative filtering.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A claims that replacing the inner product with a multi-layer perceptron (NCF) provides significant improvements in recommendation performance. In contrast, Paper B reports that with proper hyperparameter selection, a simple dot product substantially outperforms the MLP-based approach proposed in Paper A. Paper B concludes that the dot product is a better default choice, directly challenging the findings of Paper A."
+}
